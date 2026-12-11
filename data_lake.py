@@ -125,11 +125,7 @@ def main():
     input("Pressione Enter para continuar...")
     
     # Exemplo de consulta no Data Lake usando DuckDB
-    query = """
-    SELECT nome, idade 
-    FROM usuarios 
-    WHERE idade > 30
-    """
+    query = input("Digite a query SQL:")
     result = dl.query_data(query)
     
     input("Pressione Enter para continuar...")
