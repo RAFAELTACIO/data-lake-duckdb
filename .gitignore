@@ -1,0 +1,13 @@
+# dados gerados pelo pipeline
+data/*
+!data/.gitkeep
+*.parquet
+*.duckdb
+
+# ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# segredos
+.env
